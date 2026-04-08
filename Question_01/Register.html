@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- 
+   Name: Abdul Basit 
+   Reg Number: SP24-BCS-033 
+   Task: Question 1 - Registration Page (Form)
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Abdul Basit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="layout-container">
+        <header>
+            <h1>COMSATS University Islamabad</h1>
+            <p>Department of Computer Science - Web Technologies Lab</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="Question 1.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Services.html">Services</a></li>
+                <li><a href="Register.html" class="active">Register</a></li>
+            </ul>
+        </nav>
+
+        <aside class="sidebar-l">
+            <div class="content-inner">
+                <h3>Why Register?</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">Gain access to exclusive lab resources and community support.</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-inner">
+                <h2>Student Registration Form</h2>
+                <p>Please fill out the form below to register for the upcoming lab seminar.</p>
+                
+                <div class="form-container">
+                    <form id="registrationForm" onsubmit="event.preventDefault(); alert('Registration Submitted Successfully!');">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="regNum">Registration Number</label>
+                            <input type="text" id="regNum" placeholder="e.g. SP24-BCS-XXX" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Campus Email</label>
+                            <input type="email" id="email" placeholder="Enter campus email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="course">Preferred Course</label>
+                            <input type="text" id="course" placeholder="e.g. Web Technologies" required>
+                        </div>
+                        <button type="submit">Complete Registration</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+
+        <aside class="sidebar-r">
+            <div class="content-inner">
+                <h3>Help Desk</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">For any issues, contact support at support@cui-attock.edu.pk</p>
+            </div>
+        </aside>
+
+        <footer>
+            <p>&copy; 2026 Abdul Basit (SP24-BCS-033). All rights reserved.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.75rem;">Web Technologies Lab Midterm - Attock Campus</p>
+        </footer>
+    </div>
+</body>
+</html>

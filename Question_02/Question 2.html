@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!-- 
+   Name: Abdul Basit 
+   Reg Number: SP24-BCS-033 
+   Task: Question 2 - Form Validation Script (JS & Regex)
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 2 - Form Validation | Abdul Basit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .validation-page {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+        .success-banner {
+            display: none;
+            background: #dcfce7;
+            color: #166534;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body class="validation-page">
+    <div class="form-container" style="width: 100%; max-width: 450px;">
+        <div id="successBanner" class="success-banner">
+            Form Validated Successfully!
+        </div>
+        
+        <h2 style="text-align: center; margin-bottom: 0.5rem;">Question 2</h2>
+        <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem; font-size: 0.9rem;">
+            Form Validation using Regular Expressions
+        </p>
+
+        <form id="validationForm" novalidate>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your full name">
+                <div id="nameError" class="error-message">Name is required</div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="email@domain.com">
+                <div id="emailError" class="error-message">Invalid email format (@ and domain required)</div>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="At least 8 chars with 1 number">
+                <div id="passwordError" class="error-message">Min 8 characters and at least one number required</div>
+            </div>
+
+            <button type="submit">Validate and Submit</button>
+        </form>
+
+        <div style="margin-top: 1.5rem; text-align: center;">
+            <a href="Question 1.html" style="color: var(--primary); font-size: 0.875rem; text-decoration: none;">&larr; Back to Question 1</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
