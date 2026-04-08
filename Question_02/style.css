@@ -1,0 +1,196 @@
+/* 
+   Name: Abdul Basit 
+   Reg Number: SP24-BCS-033 
+   Description: Core styles for Lab Midterm Examination. 
+   Performance optimized: Minimized layout shifts and efficient selectors.
+*/
+
+:root {
+    --primary: #6366f1;
+    --primary-hover: #4f46e5;
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text: #1e293b;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+    --header-bg: #1e293b;
+    --header-text: #f8fafc;
+    --footer-bg: #0f172a;
+    --radius: 12px;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --font: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font);
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* Layout Grid for Q1 */
+.layout-container {
+    display: grid;
+    grid-template-areas: 
+        "header header header"
+        "nav nav nav"
+        "sidebar-l main sidebar-r"
+        "footer footer footer";
+    grid-template-columns: 250px 1fr 250px;
+    grid-template-rows: auto auto 1fr auto;
+    min-height: 100vh;
+    gap: 0;
+}
+
+header {
+    grid-area: header;
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    padding: 1.5rem 2rem;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+nav {
+    grid-area: nav;
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 500;
+    transition: color 0.2s, transform 0.2s;
+}
+
+nav a:hover, nav a.active {
+    color: var(--primary);
+    transform: translateY(-1px);
+}
+
+.sidebar-l { grid-area: sidebar-l; border-right: 1px solid var(--border); background: var(--card-bg); }
+.main-content { grid-area: main; background: #fff; }
+.sidebar-r { grid-area: sidebar-r; border-left: 1px solid var(--border); background: var(--card-bg); }
+
+.content-inner {
+    padding: 2.5rem;
+}
+
+footer {
+    grid-area: footer;
+    background-color: var(--footer-bg);
+    color: #94a3b8;
+    padding: 2rem;
+    text-align: center;
+    font-size: 0.875rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .layout-container {
+        grid-template-areas: 
+            "header"
+            "nav"
+            "main"
+            "sidebar-l"
+            "sidebar-r"
+            "footer";
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto auto auto;
+    }
+    .sidebar-l, .sidebar-r {
+        border: none;
+        border-top: 1px solid var(--border);
+    }
+}
+
+/* Form Styles */
+.form-container {
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: inherit;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+button {
+    width: 100%;
+    padding: 0.75rem;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: var(--primary-hover);
+}
+
+.error-message {
+    color: #ef4444;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    display: none;
+}
+
+/* Media styling for Q1 Services */
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.media-card img, .media-card video {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
