@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- 
+   Name: Abdul Basit 
+   Reg Number: SP24-BCS-033 
+   Task: Question 1 - Responsive Layout (Home Page)
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1 - Home | Abdul Basit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="layout-container">
+        <header>
+            <h1>COMSATS University Islamabad</h1>
+            <p>Department of Computer Science - Web Technologies Lab</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="Question 1.html" class="active">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Services.html">Services</a></li>
+                <li><a href="Register.html">Register</a></li>
+            </ul>
+        </nav>
+
+        <aside class="sidebar-l">
+            <div class="content-inner">
+                <h3>Quick Links</h3>
+                <p>Useful resources for students.</p>
+                <hr style="margin: 1rem 0; border: 0; border-top: 1px solid var(--border);">
+                <ul style="list-style: none; color: var(--text-muted); font-size: 0.9rem;">
+                    <li style="margin-bottom: 0.5rem;">• Lab Manuals</li>
+                    <li style="margin-bottom: 0.5rem;">• Lecture Notes</li>
+                    <li style="margin-bottom: 0.5rem;">• Submission Portal</li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-inner">
+                <h2>Welcome to Web Technologies Lab</h2>
+                <div style="margin: 1.5rem 0;">
+                    <p>This is a responsive webpage layout designed using DIVs and CSS. The layout includes a header, navigation menu, main content area with sidebars, and a footer.</p>
+                    <p style="margin-top: 1rem;">This project demonstrates the core concepts of responsive design, ensuring a seamless experience across desktop and mobile devices. Our goal is to create modular and maintainable web structures.</p>
+                </div>
+                <div style="background: var(--bg); padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--primary);">
+                    <p><strong>Note:</strong> Navigation remains consistent across all pages, while the main content area dynamically updates based on the selected section.</p>
+                </div>
+            </div>
+        </main>
+
+        <aside class="sidebar-r">
+            <div class="content-inner">
+                <h3>Latest News</h3>
+                <article style="margin-bottom: 1.5rem;">
+                    <h4 style="font-size: 0.9rem;">Midterm Schedule</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-muted);">The lab midterm is scheduled for April 8th, 2026.</p>
+                </article>
+                <article>
+                    <h4 style="font-size: 0.9rem;">Project Submission</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-muted);">Final project proposals are due next week.</p>
+                </article>
+            </div>
+        </aside>
+
+        <footer>
+            <p>&copy; 2026 Abdul Basit (SP24-BCS-033). All rights reserved.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.75rem;">Web Technologies Lab Midterm - Attock Campus</p>
+        </footer>
+    </div>
+</body>
+</html>
